@@ -52,5 +52,5 @@ Simply click any of the color buttons located at the bottom of the page to chang
 
 ## 👤 Author
 
-*   **[https://github.com/abhikumar45444]** - [Your GitHub Profile Link]
+*   **[https://github.com/abhikumar45444]**
 
